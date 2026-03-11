@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitty's Store</title>
+    <link rel="stylesheet" href="tarea6.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="logo"> <span class="bolt">🎀</span></div>
+        <nav id="navbar">
+            <ul>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#products">Productos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="container intro">
+            <h1>Kitty's Store🎀</h1>
+            <p>En Kitty's Store🎀 encuentras prouctos de hello kitty a buen precio buena atencion al cliente.</p>
+            
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Nuestra Misión</h>
+                    <p>Te ayudaremos a encontrar tu producto de hello kitty favorito🌸</p>
+                </div>
+                <div class="card">
+                    <h3>Nuestra Visión</h3>
+                    <p>Una buena atencion al cliente y que se vaya satisfecho con su producto🌸</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="container">
+            <h2>Nuestro producto estrella</h2>
+            <div class="accesorio-container">
+
+                <article class="product-card">
+                    <img src="./imagenes/OIP (1).webp" alt="Peluche de Hello Kitty">
+                    <div class="card-content">
+                        <span class="brand"> Peluche</span>
+                        <h3>Peluche</h3>
+                        <p>Hermoso peluche de Hello Kitty con moño rojo</p>
+                        <p class="price">$15</p>
+                        <button class="btn-cart">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="./imagenes/OIP (2).jpg" alt="Kit de Skincare">
+                    <div class="card-content">
+                        <span class="brand">Skincare</span>
+                        <h3>Kit de Skincare</h3>
+                        <p>Son 4 productos de skincare lleva crema hidratante,agua de rosas,toallitas humedas,y un exfoliante</p>
+                        <p class="price">$25</p>
+                        <button class="btn-cart">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="./imagenes/OIP (3).webp" alt="Neceser grande">
+                    <div class="card-content">
+                        <span class="brand">Neceser</span>
+                        <h3>Neceser de Hello Kitty grande</h3>
+                        <p>Neceser de Hello Kitty grande tiene muchos compartimentos para aguardar tus productos</p>
+                        <p class="price">$30</p>
+                        <button class="btn-cart">Añadir al carrito</butto>
+                            
+                        </article>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contáctanos</h2>
+            <form action="#" class="contact-form">
+                <label for="name">Nombre completo</label>
+                <input type="text" id="name" placeholder="Aurelio Jaramillo" required>
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" placeholder="tu@correo.com" required>
+
+                <label for="message">Tu mensaje</label>
+                <textarea id="message" rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                
+                <button type="submit" class="btn-submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <p>&copy; 2026 Kitty's Store🎀 El Salvador</p>
+    </footer>
+
+</body>
+</html>
